@@ -1,5 +1,7 @@
 # HorizonX plugin for AI coding agents
 
+[![HorizonX MCP connector](https://glama.ai/mcp/connectors/io.github.Mdx2025/horizonx/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Mdx2025/horizonx)
+
 Search [HorizonX](https://horizonx.so) in plain language and drop the result straight into your code: animated UI components, device mockups, image textures, WebGL shaders and custom mouse cursors exported as HTML, Svelte or React, plus landing pages, UI kits, design systems, 3D models and open-source icon libraries as files.
 
 The plugin bundles two things:
