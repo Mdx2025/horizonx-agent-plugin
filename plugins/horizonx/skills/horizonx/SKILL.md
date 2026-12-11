@@ -1,15 +1,14 @@
 ---
 name: horizonx
-description: Find and add HorizonX animated UI components, device mockups, image textures, WebGL shaders, custom cursors, placeholder logos, OKLCH color palettes, landing page templates, UI kits, design systems, 3D models, game assets, 3D environments and icon libraries through the HorizonX MCP server. Use when the user asks for a visual effect, animated section, shader or texture background, custom cursor, placeholder logo, color palette, device mockup, ready-made landing page, UI kit, design system, 3D model, icon set, or mentions HorizonX.
+description: Find and add HorizonX animated UI components, device mockups, image textures, WebGL shaders, custom cursors, placeholder logos, landing page templates, UI kits, design systems, 3D models, game assets, 3D environments and icon libraries through the HorizonX MCP server. Use when the user asks for a visual effect, animated section, shader or texture background, custom cursor, placeholder logo, device mockup, ready-made landing page, UI kit, design system, 3D model, icon set, or mentions HorizonX.
 ---
 
 # HorizonX
 
-The `horizonx` MCP server exposes two catalogues plus color palettes, discovery and quota checks:
+The `horizonx` MCP server exposes two catalogues plus catalogue discovery and quota checks:
 
 - **Components** (generated code: HTML, Svelte or React): animated UI components, device/product mockups, image textures, WebGL shaders, custom cursors and Logoipsum placeholder logos.
 - **Library** (ready-made files): landing pages, templates, UI kits, design systems, images, videos, 3D models (glTF), open-source icon libraries (SVG), plus sounds, game assets and 3D environments where enabled on the server.
-- **Palettes**: `export_palette` builds an 11-step OKLCH color scale and gradient directly from a hex color (free, no search needed).
 
 Pick Components for an element dropped into an existing page, Library for a whole page, kit or asset pack, and `browse_catalogue` for open-ended discovery ("what do you have", "what is new", "what is popular").
 

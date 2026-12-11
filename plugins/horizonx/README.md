@@ -18,7 +18,6 @@ To use HorizonX in a chat app instead, it is listed in the [Claude connectors di
 | `search_components` | Searches components, mockups, textures, shaders, cursors and logos | No |
 | `get_component` | Shows one component, its parameters, similar items and co-used products | No |
 | `export_component` | Returns code for a component or logo | Uses one export the first time in 30 days |
-| `export_palette` | Builds an 11-step OKLCH color scale and gradient file from a hex color | No |
 | `search_library` | Searches templates, UI kits, design systems, assets, game assets and 3D environments | No |
 | `get_library_item` | Shows one Library product, file sizes and optional package preview (`contents: true`) | No |
 | `download_library_item` | Returns short-lived download links (and remaining download quota) | Uses one download the first time that day/month |
